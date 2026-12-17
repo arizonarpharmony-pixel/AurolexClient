@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "aurolex",
+  "version": "${version}",
+  "name": "Aurolex Client",
+  "description": "Blood red visuals: HUD, hit effects, jump effects.",
+  "icon": "assets/aurolex/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.aurolex.AurolexClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
